@@ -1,0 +1,21 @@
+# Data
+*.parquet
+
+# Plots / generated images
+plots/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+
+# Virtualenvs
+.venv/
+venv/
